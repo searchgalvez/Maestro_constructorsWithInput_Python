@@ -1,0 +1,37 @@
+class Player:
+    def __init__(self, name, level):
+        self.name = name
+        self.level = level
+#create player
+zelda = Player('Zelda', 15)
+mario = Player('Mario', 7)
+samus = Player('Samus', 20)
+#print player info
+print('Players:')
+print(zelda.name, 'is level', zelda.level)
+print(mario.name, 'is level', mario.level)
+print(samus.name, 'is level', samus.level)
+
+print('-----------------------')
+print('Spaceships:')
+class Spaceship:
+    def __init__(self, model, shield):
+        self.model = model
+        self.shield = shield
+#create ship
+falcon = Spaceship("Falcon-X", 100)
+#print ship info
+print(falcon.model, falcon.shield)
+print('-----------------------')
+print('Books:')
+
+class Book:
+    def __init__(self, title, author):
+        self.title = title
+        self.author = author
+#create books
+the_hobbit = Book('The Hobbit', 'J.R.R. Tolkien')
+dune = Book("Dune", "Frank Herbert")
+#print book info
+print(the_hobbit.title, 'by', the_hobbit.author)
+print(dune.title, 'by', dune.author)
